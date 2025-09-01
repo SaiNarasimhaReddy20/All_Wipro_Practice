@@ -1,0 +1,5 @@
+package com.example.SpringBootGlobalExceptionHandler.exception;
+
+public class ResourceNotFoundException {
+
+}

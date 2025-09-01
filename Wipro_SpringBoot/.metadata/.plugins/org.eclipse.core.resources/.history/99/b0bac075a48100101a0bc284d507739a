@@ -1,0 +1,5 @@
+package com.example.SpringBootStarter.controller;
+
+public class SwaggerController {
+
+}

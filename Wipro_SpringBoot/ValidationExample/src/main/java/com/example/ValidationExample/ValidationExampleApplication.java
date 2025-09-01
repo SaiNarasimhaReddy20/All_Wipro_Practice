@@ -1,0 +1,14 @@
+package com.example.ValidationExample;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class ValidationExampleApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(ValidationExampleApplication.class, args);
+		System.out.println("Validation Example Started");
+	}
+
+}

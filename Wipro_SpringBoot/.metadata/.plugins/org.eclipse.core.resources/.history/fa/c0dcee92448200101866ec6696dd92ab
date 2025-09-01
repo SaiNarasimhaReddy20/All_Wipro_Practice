@@ -1,0 +1,5 @@
+package com.example.ValidationExample.dao;
+
+public interface UserRepository {
+
+}

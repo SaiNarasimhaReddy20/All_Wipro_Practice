@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\91918\Documents\Wipro_SpringFramework"/>
+			<item value="C:\Users\91918\Documents\Wipro_SpringFramework\SpringMvcJava"/>
+			<item value="C:\Users\91918\Documents\Wipro_SpringFramework\hibernate-manytomany-mapping\src\main\java\com\example\util\HibernateUtil.java"/>
+			<item value="C:\Users\91918\Documents\Wipro_SpringFramework\WorkNest"/>
+			<item value="C:\Users\91918\Documents\Wipro_SpringFramework\AopDemo"/>
+			<item value="C:\Users\91918\Documents\Wipro_SpringFramework\Demo_Java_Project"/>
+			<item value="C:\Users\91918\Documents\Wipro_SpringFramework\Demo_Java_Project\src\com\example\orderapp\OrderApp.java"/>
+			<item value="C:\Users\91918\Documents\Wipro_SpringFramework\quickstartapp\pom.xml"/>
+			<item value="C:\Users\91918\Documents\Wipro_SpringFramework\quickstartapp"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="com.example.worknestapp"/>
+			<item value="com.example.WorkNestApp"/>
+			<item value="com.example"/>
+			<item value="com.company.WorkNestApp"/>
+			<item value="com.example.springhibernatemanytomanymapping"/>
+			<item value="com.example.hibernate_manytomany_mapping"/>
+			<item value="com.wipro.mvc.SpringMvcJava"/>
+			<item value="com.wipro.mvc.mvctestdemo"/>
+			<item value="com.wipro.mvctestdemo"/>
+			<item value="com.example.SpringCore"/>
+		</list>
+		<list key="groupId">
+			<item value="com.example"/>
+			<item value="com.company"/>
+			<item value="com.wipro.mvc"/>
+			<item value="com.wipro"/>
+		</list>
+		<list key="artifactId">
+			<item value="WorkNestApp"/>
+			<item value="WorkNest"/>
+			<item value="springhibernatemanytomanymapping"/>
+			<item value="hibernate-manytomany-mapping"/>
+			<item value="SpringMvcJava"/>
+			<item value="mvctestdemo"/>
+			<item value="SpringCore"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

@@ -1,0 +1,4 @@
+1755864832457	Rename resource 'hibernate.cfg.xml'
+1755919126507	Move 'web-resources' to 'webapp'
+1755919243900	Move 'web-resources' to 'WEB-INF'
+1755919483388	Delete element

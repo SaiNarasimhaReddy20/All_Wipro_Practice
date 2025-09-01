@@ -1,0 +1,7 @@
+127.0.0.1 - - [16/Aug/2025:08:13:07 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [16/Aug/2025:08:13:10 +0530] "GET /LoanActivity/ HTTP/1.1" 404 769
+0:0:0:0:0:0:0:1 - - [16/Aug/2025:08:13:11 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [16/Aug/2025:08:13:42 +0530] "GET /LoanActivity/login.jsp HTTP/1.1" 200 865
+0:0:0:0:0:0:0:1 - - [16/Aug/2025:08:15:44 +0530] "GET /LoanActivity/ HTTP/1.1" 404 769
+0:0:0:0:0:0:0:1 - - [16/Aug/2025:08:15:55 +0530] "GET /LoanActivity/LoanForm.jsp?username=sai&password=sai HTTP/1.1" 200 853
+0:0:0:0:0:0:0:1 - - [16/Aug/2025:08:16:17 +0530] "POST /LoanActivity/processLoan.jsp HTTP/1.1" 500 7029

@@ -1,0 +1,4 @@
+com\company\model\ReportCard.class
+com\company\util\HibernateUtil.class
+com\company\model\Student.class
+com\company\App.class

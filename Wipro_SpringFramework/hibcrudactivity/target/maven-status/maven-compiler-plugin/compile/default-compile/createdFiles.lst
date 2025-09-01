@@ -1,0 +1,5 @@
+com\company\hibcrudactivity\NativeQueryy.class
+com\company\hibcrudactivity\App.class
+com\company\hibcrudactivity\HQL.class
+com\company\hibcrudactivity\Util\HibernateUtil.class
+com\company\hibcrudactivity\model\Employee.class

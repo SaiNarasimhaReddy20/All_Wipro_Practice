@@ -1,0 +1,5 @@
+package com.example.SpringBootGlobalExceptionHandler.controller;
+
+public class ProductController {
+
+}

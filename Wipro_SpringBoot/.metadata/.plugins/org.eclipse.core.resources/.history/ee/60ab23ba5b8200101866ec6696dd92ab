@@ -1,0 +1,5 @@
+package com.example.SpringBootGlobalExceptionHandler.service;
+
+public class ProductService {
+
+}

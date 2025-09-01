@@ -1,0 +1,18 @@
+package com.example.SpringBootStarter.controller;
+
+
+@Configuration
+public class SwaggerController {
+	
+	@Bean
+	public GroupedOpenApi api()
+	{
+		return GroupedOpenApi.builder()
+				.group("private")
+				.pathsToMatch("/customer/**")
+				.build();
+		
+	}
+
+}
+    

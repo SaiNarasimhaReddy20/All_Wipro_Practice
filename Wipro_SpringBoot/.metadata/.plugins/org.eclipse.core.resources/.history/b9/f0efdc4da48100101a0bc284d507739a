@@ -1,0 +1,5 @@
+package com.example.SpringBootStarter.entity;
+
+public class Customer {
+
+}

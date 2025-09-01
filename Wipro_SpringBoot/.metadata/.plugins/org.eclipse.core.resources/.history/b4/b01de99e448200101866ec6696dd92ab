@@ -1,0 +1,5 @@
+package com.example.ValidationExample.model;
+
+public class User {
+
+}
