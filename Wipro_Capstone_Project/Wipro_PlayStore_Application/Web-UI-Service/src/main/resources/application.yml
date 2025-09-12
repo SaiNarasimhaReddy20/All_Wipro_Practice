@@ -1,0 +1,37 @@
+server:
+  port: 8000
+
+spring:
+  application:
+    name: web-ui-service
+  main:
+    web-application-type: reactive
+  thymeleaf:
+    prefix: classpath:/templates/
+    suffix: .html
+    cache: false
+    reactive:
+      max-chunk-size: 1024
+  webflux:
+    static-path-pattern: /**
+  web:
+    resources:
+      static-locations: classpath:/static/
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+    instance-id: ${spring.application.name}:${server.port}
+
+logging:
+  level:
+    com.example: DEBUG
+
+jwt:
+  secret: playStoreSecretKey2023ThisIsAVeryLongSecretKeyForJWT
+  expiration: 86400000
+
+user-service:
+  url: http://user-service:8081  # Use service name for Eureka discovery

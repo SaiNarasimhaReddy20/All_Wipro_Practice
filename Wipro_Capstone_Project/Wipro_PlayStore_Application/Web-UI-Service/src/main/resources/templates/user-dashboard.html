@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>User Dashboard - Play Store</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Play Store</div>
+            <ul id="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/dashboard" class="active">Dashboard</a></li>
+                <li><a href="/notifications">Notifications</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <h1>User Dashboard</h1>
+        
+        <div class="search-section">
+            <form id="searchForm">
+                <input type="text" id="searchQuery" placeholder="Search apps..." required>
+                <button type="submit" class="btn">Search</button>
+            </form>
+        </div>
+        
+        <div class="filter-section">
+            <h3>Filter by Rating</h3>
+            <div class="rating-filters">
+                <button class="filter-btn" data-rating="4">⭐ 4.0+</button>
+                <button class="filter-btn" data-rating="3">⭐ 3.0+</button>
+                <button class="filter-btn" data-rating="2">⭐ 2.0+</button>
+            </div>
+        </div>
+        
+        <div id="error-message" class="error" style="display: none;"></div>
+        <div id="success-message" class="success" style="display: none;"></div>
+        
+        <div id="apps-container" class="apps-grid">
+            <div class="loading">Loading apps...</div>
+        </div>
+    </main>
+    
+    <script src="js/auth.js"></script>
+    <script src="js/user-dashboard.js"></script>
+</body>
+</html>

@@ -6,6 +6,11 @@
 		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
 		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
 		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="C:\Users\91918\Documents\Wipro_SpringBoot"/>
+			<item value="C:\Users\91918\Documents\Wipro_Microservices\Week8Day2_PaymentApplication"/>
+			<item value="C:\Users\91918\Documents\Wipro_Microservices\Week8Day2_OrderApplication"/>
+			<item value="C:\Users\91918\Documents\Wipro_Microservices\CloudConfigServer"/>
+			<item value="C:\Users\91918\Documents\Wipro_Microservices\CloudApiGateway"/>
 			<item value="C:\Users\91918\Documents\Wipro_Microservices\OrderApp"/>
 			<item value="C:\Users\91918\Documents\Wipro_Microservices\EurekaServer"/>
 		</list>

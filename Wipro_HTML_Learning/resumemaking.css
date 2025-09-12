@@ -1,0 +1,38 @@
+body{
+    font-family: Arial;
+    background-color: #ffffff;
+    color: #000;
+    margin: 0;
+    padding: 20px;
+}
+.resume{
+    max-width: 700px;
+    margin: 50px;
+    line-height: 1.6;
+}
+h1{
+    margin-bottom: 0;
+}
+.role{
+    color: #4CAF50;
+    margin-top: 5px;
+}
+.section{
+    color: #4CAF50;
+    margin-top: 20px;
+}
+.edu-title{
+    font-weight: bold;
+    color: #1a73e8;
+}
+.job-title{
+    font-weight: bold;
+    color: #1a73e8;
+}
+ul{
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+p{
+    margin: 5px 0;
+}

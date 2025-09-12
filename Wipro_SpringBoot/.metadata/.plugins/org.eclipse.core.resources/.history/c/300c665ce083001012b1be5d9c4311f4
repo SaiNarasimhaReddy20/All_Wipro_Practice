@@ -1,5 +1,0 @@
-package com.company.repo;
-
-public interface PersonRepo {
-
-}

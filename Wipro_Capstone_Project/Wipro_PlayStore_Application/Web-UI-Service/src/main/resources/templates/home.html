@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Play Store - Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Play Store</div>
+            <ul id="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/login">Login</a></li>
+                <li><a href="/register">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="hero">
+            <h1>Welcome to Play Store</h1>
+            <p>Discover amazing apps and games here</p>
+            <a href="/register" class="btn">Get Started</a>
+        </section>
+        
+        <section class="featured-apps">
+            <h2>Featured Apps</h2>
+            <div id="apps-container">
+                <div class="loading">Loading apps...</div>
+            </div>
+        </section>
+        
+        <section class="categories">
+            <h2>Browse by Category</h2>
+            <div class="category-list">
+                <a href="/category/GAMES" class="category-btn">Games</a>
+                <a href="/category/BEAUTY" class="category-btn">Beauty</a>
+                <a href="/category/FASHION" class="category-btn">Fashion</a>
+                <a href="/category/HEALTH" class="category-btn">Health</a>
+                <a href="/category/WOMEN" class="category-btn">Women</a>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2023 Play Store. All rights reserved.</p>
+    </footer>
+    
+    <script src="js/auth.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

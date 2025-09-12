@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #3b7dff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+}
+
+.input-group {
+    position: relative;
+    margin: 15px 0;
+}
+
+.input-group i {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    color: gray;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px 35px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+
+
+.remember {
+    text-align: left;
+    margin: 10px 0;
+}
+
+.btn {
+    background: #e61e70;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.or {
+    margin: 15px 0;
+    color: gray;
+}
+
+
+
+.facebook {
+    background: #3b5998;
+    color: white;
+}
+
+.google {
+    background: #db4437;
+    color: white;
+}
+
+.signup-text {
+    margin-top: 15px;
+    font-size: 14px;
+}
+.signup-text a {
+    color: #3b7dff;
+    text-decoration: none;
+}
